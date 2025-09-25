@@ -1,0 +1,17 @@
+# Framework principal
+fastapi==0.115.0
+
+# Servidor ASGI para correr FastAPI
+uvicorn[standard]==0.30.1
+
+# ORM para trabajar con la BD
+sqlalchemy==2.0.34
+
+# Driver MySQL para SQLAlchemy
+pymysql==1.1.1
+
+# Manejo de validaciones y modelos (lo usa FastAPI internamente)
+pydantic==2.9.2
+
+# Variables de entorno (útil para credenciales/configs)
+python-dotenv==1.0.1
